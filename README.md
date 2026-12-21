@@ -1,6 +1,10 @@
 # 轻衡 · 健康测评系统
 
+[![CI](https://github.com/jlmyc/health-assessment/actions/workflows/ci.yml/badge.svg)](https://github.com/jlmyc/health-assessment/actions/workflows/ci.yml)
+
 一个面向体重管理产品的健康测评（Quiz Funnel）后端，覆盖：分步保存与进度恢复 → 服务端健康评估 → 订阅鉴权差异化返回 → 模拟支付闭环，并配有完整自动化测试。
+
+相关文档：[数据库 Schema 关系图](docs/SCHEMA.md) · [AI 使用复盘](docs/AI_REVIEW.md)
 
 技术栈：**Next.js 15 (App Router) + TypeScript + Prisma + PostgreSQL + Zod + Vitest**。
 
