@@ -8,12 +8,12 @@
 
 ## 线上演示
 
-- **公网链接**：https://bf8608514a41ba.app.lhr.life （临时隧道，指向本机 `next start` + 本地 PostgreSQL 内核；如链接失效请见 [部署说明](docs/DEPLOYMENT.md) 自行部署到 Vercel）
+- **公网链接**：https://6ec591f85500e7.app.lhr.life （临时隧道，指向本机 `next start` + 本地 PostgreSQL 内核；如链接失效请见 [部署说明](docs/DEPLOYMENT.md) 自行部署到 Vercel）
 - **已支付测试 sessionId**：`a39d76ff-1c94-417d-be9f-acd5590047f8`（已走完测评 + `/pay`，直接带 `x-session-id` 请求结果接口可拿到完整数据）
 - 对比示例：
   ```bash
   # 会员完整结果（应 locked=false，含 projectionCurve）
-  curl -s https://bf8608514a41ba.app.lhr.life/api/sessions/current/result \
+  curl -s https://6ec591f85500e7.app.lhr.life/api/sessions/current/result \
     -H "x-session-id: a39d76ff-1c94-417d-be9f-acd5590047f8"
   ```
   另新建一个未支付会话并提交后请求同一接口，可看到 `locked=true` 的脱敏返回。
